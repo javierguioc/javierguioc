@@ -10,7 +10,7 @@ A money app that shows how close you are to your goal, not just what you spent.
 
 - An AI agent that proposes and never acts without your tap (Amazon Bedrock: Nova Lite, Titan Embeddings)
 - Next.js, TypeScript and Postgres with row-level security, on AWS Amplify Gen 3
-- 242 automated tests, and 22 journeys a real browser walks on the live app
+- 259 automated tests, and 24 journeys a real browser walks on the live app
 
 ## Also
 
