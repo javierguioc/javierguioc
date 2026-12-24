@@ -1,6 +1,6 @@
 # Hi, I'm Javier 👋
 
-Full-stack engineer in Medellín, Colombia. I build AI products end to end: the interface, the
+Senior Software Engineer at Mercado Libre, in Medellín, Colombia. I build AI products end to end: the interface, the
 backend, the AI behind it, and the tests that prove it works.
 
 ## Now: [Closer](https://github.com/javierguioc/closer)
