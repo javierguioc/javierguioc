@@ -31,6 +31,6 @@ looks for the ones with signs of pests.
 **I work with** TypeScript · React · Next.js · Node.js · Python · PostgreSQL · AWS (Amplify, Bedrock) ·
 Hugging Face · Playwright · Vitest · GitHub Actions
 
-[Portfolio](https://javierguioc.github.io) · [LinkedIn](https://www.linkedin.com/in/javier-guio/) · [X](https://x.com/javierguioc) · [YouTube](https://www.youtube.com/@Javierguioc)
+[Portfolio](https://javierguioc.github.io) · [LinkedIn](https://www.linkedin.com/in/javier-guio/) · [X](https://x.com/javierguioc)
 
 <sub>Javier Guio is the short name of Hernán Javier Guio Carrillo.</sub>
