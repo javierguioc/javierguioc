@@ -12,8 +12,14 @@ A money app that shows how close you are to your goal, not just what you spent.
 
 - An AI agent that proposes and never acts without your tap (Amazon Bedrock: Nova Lite, Titan Embeddings)
 - Next.js, TypeScript and Postgres with row-level security, on AWS Amplify Gen 3
-- 264 automated tests, and 77 checks a real browser makes on the live app, one of them spoken into the microphone
-- Measured, not assumed: 83% → 100% of entries in the right category, and 95% on sentences it had never seen
+- 400+ automated tests, and 124 checks a real browser makes on the live app, one of them spoken into the microphone
+- Measured, not assumed: 83% → 98% of entries in the right category, and 95% on sentences it had never seen
+
+## Published research
+
+[Application of the Watershed Segmentation Method in the Separation and Identification of Individual Leaves in Potato Crops](https://doi.org/10.1007/978-3-030-40309-6_17)
+(Springer, 2020). Computer vision for farmers: it separates each leaf in a picture of the crop, and a neural network
+looks for the ones with signs of pests.
 
 ## Also
 
@@ -25,4 +31,6 @@ A money app that shows how close you are to your goal, not just what you spent.
 **I work with** TypeScript · React · Next.js · Node.js · Python · PostgreSQL · AWS (Amplify, Bedrock) ·
 Hugging Face · Playwright · Vitest · GitHub Actions
 
-[LinkedIn](https://www.linkedin.com/in/javier-guio/) · [Portfolio](https://javierguioc.github.io)
+[Portfolio](https://javierguioc.github.io) · [LinkedIn](https://www.linkedin.com/in/javier-guio/) · [X](https://x.com/javierguioc) · [YouTube](https://www.youtube.com/@Javierguioc)
+
+<sub>Javier Guio is the short name of Hernán Javier Guio Carrillo.</sub>
