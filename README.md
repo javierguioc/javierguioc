@@ -23,8 +23,10 @@ looks for the ones with signs of pests.
 
 ## Also
 
-- [NLP demos on Hugging Face](https://huggingface.co/JavierGuio): emotion classification, attention maps,
-  multilingual entity recognition, text generation, summarization
+- [NLP Lab](https://huggingface.co/spaces/JavierGuio/nlp-lab): six experiments that show how language models work,
+  from attention maps to summaries
+- [Jarvis, Wallet and Fitness](https://javierguioc.github.io/#projects): the apps of my own life. Their code is private,
+  and the portfolio has a small demo of each
 - [A 3D escape room in the browser](https://javierguioc.github.io/mateos-forest/) (Three.js)
 - [ShopSync](https://github.com/javierguioc/shopSync): a shopping cart with hexagonal architecture
 
